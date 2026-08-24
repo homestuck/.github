@@ -1,5 +1,5 @@
 name: '🚀➕ Enhancement Request'
-about: 'Suggest an enhancement or an improvement of an existing feature for this project.'
+description: 'Suggest an enhancement or an improvement of an existing feature for this project.'
 title: '[Feat]: '
 labels: ['type: enhancement']
 type: Enhancement
