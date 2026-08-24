@@ -1,0 +1,42 @@
+name: '🚀➕ Enhancement Request'
+about: 'Suggest an enhancement or an improvement of an existing feature for this project.'
+title: '[Feat]: '
+labels: ['type: enhancement']
+type: Enhancement
+body:
+  - type: textarea
+    id: related-problem
+    attributes:
+      label: Is your enhancement request related to a problem? Please describe.
+      description: A clear and concise description of what the problem is.
+      placeholder: I'm always frustrated when...
+  - type: textarea
+    id: describe-the-solution
+    attributes:
+      label: Describe the solution you'd like.
+      description: A clear and concise description of what you want to happen.
+      placeholder: I would solve this problem by...
+  - type: textarea
+    id: considered-alternatives
+    attributes:
+      label: Describe alternatives you've considered.
+      description: A clear and concise description of any alternative solutions or features you've considered.
+      placeholder: Other possible solutions would be to...
+  - type: textarea
+    id: additional-context
+    attributes:
+      label: Additional context
+      description: Add any other context or additional information about the problem here.
+      placeholder: It may be helpful to know that...
+  - type: markdown
+    attributes:
+      value: |
+        > [!CAUTION]
+        > 📛📛📛📛📛📛📛📛📛📛📛📛📛📛📛📛📛📛📛📛📛📛📛📛📛📛📛📛📛📛📛📛
+        >
+        > Oh, hi there! 😄
+        >
+        > To expedite issue processing, please search open and closed issues before submitting a new one.
+        > Please read our Rules of Conduct at this repository's `.github/CODE_OF_CONDUCT.md`
+        >
+        > 📛📛📛📛📛📛📛📛📛📛📛📛📛📛📛📛📛📛📛📛📛📛📛📛📛📛📛📛📛📛📛📛

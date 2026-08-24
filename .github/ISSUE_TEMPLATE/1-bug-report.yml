@@ -1,8 +1,8 @@
 name: '🐞 Bug Report'
 description: 'Report an issue to help the project improve.'
 title: '[Bug]: '
-labels: ['Bug']
-type: bug
+labels: ['type: bug']
+type: Bug
 body:
   - type: textarea
     id: describe-the-bug
@@ -70,7 +70,6 @@ body:
     attributes:
       value: |
         > [!CAUTION]
-        > ### Please check open issues before submitting!
         > 📛📛📛📛📛📛📛📛📛📛📛📛📛📛📛📛📛📛📛📛📛📛📛📛📛📛📛📛📛📛📛📛
         >
         > Oh, hi there! 😄
